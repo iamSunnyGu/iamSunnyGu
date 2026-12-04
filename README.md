@@ -7,4 +7,4 @@ I'm interested in:
 - Turning open data into dashboards and stories people can act on
 - Using AI to build small tools that make everyday tasks easier
 
-📫 [LinkedIn](https://www.linkedin.com/in/xuanyi-gu-sunny/) · sunny20040514@outlook.com
+📫 [LinkedIn](https://www.linkedin.com/in/xuanyi-gu-sunny/)
